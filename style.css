@@ -1,0 +1,41 @@
+body {
+  background-color: #e6f2ff;
+  line-height: 1.2;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+  color: #003366;
+}
+h2 {
+  color: #004080;
+  padding-bottom: 3px;
+  border-bottom: 1px solid;
+}
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 10px auto;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+.contact {
+  text-align: center;
+}
+a {
+  color: #0059b3;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+ul {
+  margin: 5px 0 15px 20px;
+}
+li:hover {
+  background-color: #f0f7ff;
+  border-radius: 5px;
+  transition: 0.2s;
+}
